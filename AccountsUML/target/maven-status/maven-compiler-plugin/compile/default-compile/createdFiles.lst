@@ -1,0 +1,7 @@
+model\CurrentAccount.class
+model\SavingsAccount.class
+model\accountsuml\AccountsUML.class
+Main\Main.class
+model\Statement.class
+model\Account.class
+model\Customer.class
